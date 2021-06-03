@@ -8,7 +8,7 @@ It depends if you have some aim, what you want to reach with TF-G2 autogyro (eve
 ### I'm missing some features on the TF-G2 autogyro
 Simply create a fork o [TF-G2](https://github.com/ThunderFly-aerospace/TF-G2) repository; create modifications there and create back a pull-request to [upstream repository](https://github.com/ThunderFly-aerospace/TF-G2). 
 
-If you are not sure how to create that modification, where to place it or you have another problem with it - let un know. Write some [issue](issue) or create thread in [discussion](Simply create a gyroscope fork. Create modifications here and create a pull-request to us. If you are not sure how to create the thing, where to place it or you have another problem with it. Let us know. ). 
+If you are not sure how to create that modification, where to place it or you have another problem with it - let us know. Write some [issue](https://github.com/ThunderFly-aerospace/TF-G2/issues) or create a thread in [discussion](https://github.com/ThunderFly-aerospace/TF-G2/discussions) Simply create a gyroscope fork. Create modifications here and create a pull-request for us. If you are not sure how to create the thing, where to place it or you have another problem with it. Let us know.
 
 
 # Reward
