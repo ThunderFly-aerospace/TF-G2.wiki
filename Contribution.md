@@ -11,4 +11,14 @@ Simply create a fork o [TF-G2](https://github.com/ThunderFly-aerospace/TF-G2) re
 If you are not sure how to create that modification, where to place it or you have another problem with it - let us know. Write some [issue](https://github.com/ThunderFly-aerospace/TF-G2/issues) or create a thread in [discussion](https://github.com/ThunderFly-aerospace/TF-G2/discussions) Simply create a gyroscope fork. Create modifications here and create a pull-request for us. If you are not sure how to create the thing, where to place it or you have another problem with it. Let us know.
 
 
+
+
+### Language
+You may have noticed that the content of our issues is mostly written in Czech (so far). It is, therefore, that our core-team is based in the Czech Republic and our mature language is Czech. But now, we are training to write titles of issues (at least) in English.
+
+If you are interested in a headline, you can try to translate the content of an issue with some online translators. Or write comment that you are interested in that issue and you want to know more information in english. We try to describe it in English or translate that issue content.
+
+We try to have general texts about the project written in English. 
+
+
 # Reward
